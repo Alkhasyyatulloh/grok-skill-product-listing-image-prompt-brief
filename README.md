@@ -1,5 +1,9 @@
 # Product Listing Image Prompt Brief Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A product listing image prompt brief skill for Grok that writes truthful image prompts for product listings from real product references.
 
 This product listing image prompt brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable product listing image prompt brief workflow instead of improvising each time.
